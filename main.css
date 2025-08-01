@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+body {
+    font-family: "Concert One",sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+#timer-display {
+    font-size: 5rem;
+    font-weight: bold;
+}
+#timer-title {
+    font-family: "Concert One",sans-serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
